@@ -9,19 +9,16 @@
 
 ## 🚀 Chạy Local
 
-### 1. Cài đặt dependencies
+### 1. Clone repository
+```bash
+git clone <URL_REPO>
+cd hf-space
+```
+
+### 2. Cài đặt dependencies
 ```bash
 pip install -r requirements.txt
 ```
-
-### 2. Tải model files
-⚠️ **Model files không có trên GitHub** (quá lớn - 63 MB).
-
-Cần download 2 files từ Kaggle hoặc HuggingFace:
-- `FINAL_MODEL_LightGBM_TFIDF.pkl` (~63 MB)
-- `tfidf_vectorizer.pkl` (~97 KB)
-
-Đặt vào folder `hf-space/`.
 
 ### 3. Chạy app
 ```bash
@@ -29,6 +26,8 @@ streamlit run app.py
 ```
 
 Mở trình duyệt: http://localhost:8501
+
+✅ **Model files đã có sẵn trong repo** (không cần download riêng)
 
 ## 📁 File Structure
 ```
